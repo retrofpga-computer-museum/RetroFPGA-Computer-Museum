@@ -1,4 +1,22 @@
-# RetroFPGA Computer Museum
+<p align="center"><img src="docs/branding/banner.svg" width="100%" alt="RetroFPGA Computer Museum — Rebuild the Logic. Preserve the Legacy."></p>
+
+<p align="center"><strong>重建電路邏輯，保存運算文明。</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/mission-Computing_Heritage-c4a06b" alt="Computing heritage">
+<img src="https://img.shields.io/badge/platform-FPGA-2b7185" alt="FPGA">
+<img src="https://img.shields.io/badge/workflow-Linux--first-438f8c" alt="Linux first">
+<img src="https://img.shields.io/badge/status-Research_%26_Education-526577" alt="Research and education">
+</p>
+
+<p align="center">
+<a href="README.md">English</a> ·
+<a href="https://github.com/retrofpga-computer-museum/RetroFPGA-Basys3">Basys 3 實驗室</a> ·
+<a href="#五個運算時代">博物館時代</a> ·
+<a href="#initial-exhibit-roadmap">展品路線圖</a>
+</p>
+
+---
 
 ## 開場章節 — 專案介紹
 
