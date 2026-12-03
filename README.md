@@ -1,4 +1,22 @@
-# RetroFPGA Computer Museum
+<p align="center"><img src="docs/branding/banner.svg" width="100%" alt="RetroFPGA Computer Museum — Rebuild the Logic. Preserve the Legacy."></p>
+
+<p align="center"><strong>Rebuild the Logic. Preserve the Legacy.</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/mission-Computing_Heritage-c4a06b" alt="Computing heritage">
+<img src="https://img.shields.io/badge/platform-FPGA-2b7185" alt="FPGA">
+<img src="https://img.shields.io/badge/workflow-Linux--first-438f8c" alt="Linux first">
+<img src="https://img.shields.io/badge/status-Research_%26_Education-526577" alt="Research and education">
+</p>
+
+<p align="center">
+<a href="README-ZH.md">繁體中文</a> ·
+<a href="https://github.com/retrofpga-computer-museum/RetroFPGA-Basys3">Basys 3 Laboratory</a> ·
+<a href="#five-eras-of-computing">Five Eras</a> ·
+<a href="#initial-exhibit-roadmap">Exhibit Roadmap</a>
+</p>
+
+---
 
 ## Opening Section — Project Introduction
 
@@ -14,7 +32,7 @@ As original hardware becomes increasingly rare, expensive, and difficult to main
 **Our goal is not simply to display vintage computers, but to make their architectures accessible, understandable, and operational for future generations.**
 
 ### 🔗 Explore the Project on GitHub
-[**RetroFPGA Computer Museum — GitHub**](https://github.com/johnschoolworks/RetroFPGA-Computer-Museum)
+[**RetroFPGA Computer Museum — GitHub**](https://github.com/retrofpga-computer-museum/RetroFPGA-Computer-Museum)
 
 Explore the development roadmap, FPGA implementations, educational tutorials, technical documentation, and planned exhibits.
 
